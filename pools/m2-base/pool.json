@@ -1,0 +1,25 @@
+{
+  "mode": "t2i",
+  "model": "sd15",
+  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "variant": "fp16",
+  "adapter": null,
+  "scheduler": "dpm",
+  "prompts": [
+    "a close-up portrait of an Egyptian Mau cat with distinctive dark spots on silver coat and gooseberry green eyes",
+    "a full body photograph of an athletic Egyptian Mau cat walking indoors, spotted coat, green eyes",
+    "an Egyptian Mau cat sitting on a rug in natural soft daylight, clear dark spotting pattern",
+    "a detailed photo of an Egyptian Mau cat looking at the camera, visible scarab M marking on forehead"
+  ],
+  "negative_prompt": "illustration, painting, cartoon, text, watermark, multiple cats, deformed animal, extra limbs",
+  "steps": 30,
+  "guidance": 7.5,
+  "strength": null,
+  "ip_adapter_scale": null,
+  "outpaint_scale": null,
+  "seed": 1000,
+  "size": 512,
+  "sources": [],
+  "skipped_sources": []
+}

@@ -1,0 +1,18 @@
+{
+  "method": "real",
+  "pool": null,
+  "model": "efficientnet_b0",
+  "epochs": 8,
+  "batch_size": 64,
+  "budget": 55,
+  "name": "m1-real",
+  "seed": 2,
+  "added": [],
+  "seconds": 51.5,
+  "finished": "2026-10-24T08:13:14+00:00",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce GTX 1660 Ti",
+  "python": "3.12.15",
+  "torch": "2.11.0+cu128",
+  "torchvision": "0.26.0+cu128"
+}

@@ -1,0 +1,96 @@
+{
+  "name": "m4-inpaint-one",
+  "method": "synthetic",
+  "pool": "m4-inpaint-one",
+  "model": "efficientnet_b0",
+  "epochs": 8,
+  "batch_size": 64,
+  "budget": 55,
+  "split": "val",
+  "tags": {
+    "mode": "inpaint",
+    "backgrounds": 1
+  },
+  "seeds": [
+    {
+      "seed": 0,
+      "egyptian_mau_recall": 0.75,
+      "macro_f1": 0.8792205098126151,
+      "accuracy": 0.88125,
+      "recall": {
+        "Abyssinian": 1.0,
+        "Bengal": 0.7,
+        "Birman": 0.85,
+        "Bombay": 1.0,
+        "Egyptian Mau": 0.75,
+        "Ragdoll": 0.9,
+        "Russian Blue": 1.0,
+        "Siamese": 0.85
+      }
+    },
+    {
+      "seed": 1,
+      "egyptian_mau_recall": 0.6,
+      "macro_f1": 0.8593799902581285,
+      "accuracy": 0.8625,
+      "recall": {
+        "Abyssinian": 0.95,
+        "Bengal": 0.75,
+        "Birman": 0.85,
+        "Bombay": 1.0,
+        "Egyptian Mau": 0.6,
+        "Ragdoll": 0.85,
+        "Russian Blue": 1.0,
+        "Siamese": 0.9
+      }
+    },
+    {
+      "seed": 2,
+      "egyptian_mau_recall": 0.65,
+      "macro_f1": 0.8650868591417371,
+      "accuracy": 0.86875,
+      "recall": {
+        "Abyssinian": 0.95,
+        "Bengal": 0.65,
+        "Birman": 0.9,
+        "Bombay": 1.0,
+        "Egyptian Mau": 0.65,
+        "Ragdoll": 0.85,
+        "Russian Blue": 1.0,
+        "Siamese": 0.95
+      }
+    },
+    {
+      "seed": 3,
+      "egyptian_mau_recall": 0.8,
+      "macro_f1": 0.8864500048710575,
+      "accuracy": 0.8875,
+      "recall": {
+        "Abyssinian": 0.95,
+        "Bengal": 0.7,
+        "Birman": 0.95,
+        "Bombay": 1.0,
+        "Egyptian Mau": 0.8,
+        "Ragdoll": 0.85,
+        "Russian Blue": 1.0,
+        "Siamese": 0.85
+      }
+    },
+    {
+      "seed": 4,
+      "egyptian_mau_recall": 0.75,
+      "macro_f1": 0.8982742278847153,
+      "accuracy": 0.9,
+      "recall": {
+        "Abyssinian": 0.95,
+        "Bengal": 0.75,
+        "Birman": 0.95,
+        "Bombay": 1.0,
+        "Egyptian Mau": 0.75,
+        "Ragdoll": 0.9,
+        "Russian Blue": 1.0,
+        "Siamese": 0.9
+      }
+    }
+  ]
+}
